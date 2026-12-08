@@ -77,6 +77,12 @@ function getText(el, tag) {
   return el.querySelector(tag)?.textContent?.trim() || '';
 }
 
+function decodeHtml(str) {
+  const txt = document.createElement('textarea');
+  txt.innerHTML = str;
+  return txt.value;
+}
+
 // ─── Tempo relativo ───────────────────────────────────────────────────────────
 
 function timeAgo(date) {
@@ -105,7 +111,7 @@ function renderItems(items) {
 
   feed.innerHTML = items.map(item => `
     <a class="news-item" href="${escapeAttr(item.link)}" target="_blank" rel="noopener noreferrer">
-      <div class="news-title">${escapeHtml(item.title)}</div>
+      <div class="news-title">${escapeHtml(decodeHtml(item.title))}</div>
       <div class="news-meta">
         <span class="news-source">${escapeHtml(item.source)}</span>
         ${item.date && !isNaN(item.date) ? `<span class="news-time">${timeAgo(item.date)}</span>` : ''}
