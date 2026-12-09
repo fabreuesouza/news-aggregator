@@ -11,6 +11,15 @@ const FEEDS = {
     { name: 'VentureBeat AI',  url: 'https://venturebeat.com/category/ai/feed/' },
     { name: 'The Decoder',     url: 'https://the-decoder.com/feed/' },
   ],
+  'Newsletters IA': [
+    { name: 'TLDR AI',        url: 'https://tldr.tech/api/rss/ai' },
+    { name: 'AI for Work',    url: 'https://aiforwork.beehiiv.com/feed' },
+    { name: 'AI Weekly',      url: 'https://aiweekly.co/feed' },
+    { name: 'AI by Aakash',   url: 'https://aibyaakash.substack.com/feed' },
+    { name: 'The Superpower', url: 'https://rss.beehiiv.com/feeds/GcFiF2T4I5.xml' },
+    { name: 'AIDrops',        url: 'https://rss.beehiiv.com/feeds/HyKLgoD8b4.xml' },
+    { name: 'Edney Interney', url: 'https://interney.substack.com/feed' },
+  ],
   'Política Brasileira': [
     { name: 'G1 Política', url: 'https://g1.globo.com/rss/g1/politica/' },
     { name: 'Folha',       url: 'https://feeds.folha.uol.com.br/poder/rss091.xml' },
